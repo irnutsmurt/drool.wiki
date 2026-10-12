@@ -1,0 +1,72 @@
+# Troubleshooting
+
+Find what you're seeing, then follow the link. Each page explains what the message means in plain
+words, the usual causes, and what to do, starting with the most likely.
+
+## Hosts and connections
+
+| You see | Go to |
+|---|---|
+| A host is **Unreachable**; *connection refused*, *timed out*, *no network route* | [Host Won't Connect](Host-Wont-Connect) |
+| **Host key changed**; *host key for … changed: expected …, got …* | [SSH Host Key Changed](SSH-Host-Key-Changed) |
+| **Access denied**; *authentication as "drooladmin" failed* | [Authentication Failed](Authentication-Failed) |
+| *sudo requires a password*, *the SSH user may not use sudo*, *requiretty* | [Sudo Failed](Sudo-Failed) |
+| **Needs host key** | [SSH Host Key Verification](SSH-Host-Key-Verification) |
+| **Unsupported** | The host isn't Linux, or lacks systemd ([Status Meanings](Status-Meanings#host-statuses)) |
+
+## Shepherds
+
+| You see | Go to |
+|---|---|
+| A Shepherd is **offline** | [Shepherd Offline](Shepherd-Offline) |
+| **Incompatible**, **Update required**, **Reduced capabilities**, **Identity conflict** | [Shepherd Incompatible](Shepherd-Incompatible) |
+| *CapabilityError* in a run | [Shepherd Capability Presets](Shepherd-Capability-Presets) |
+
+## Runs, packages and services
+
+| You see | Go to |
+|---|---|
+| A host's result is **outcome unknown** or **interrupted** | [Run Outcome Unknown](Run-Outcome-Unknown) |
+| *the package manager is locked by …* | [Package Manager Busy](Package-Manager-Busy) |
+| *dpkg was interrupted during an earlier operation* | [dpkg Was Interrupted](dpkg-Was-Interrupted) |
+| *… failed to start (state: failed)* | [Service Won't Start](Service-Wont-Start) |
+| A run is **paused** | [Canary Hosts](Canary-Hosts#when-a-run-is-paused) · [Batches and Failure Thresholds](Batches-and-Failure-Thresholds) |
+| Every other result word | [Failed, Interrupted and Unknown Outcomes](Failed-Interrupted-and-Unknown-Outcomes) |
+
+## Firewall
+
+| You see | Go to |
+|---|---|
+| A firewall apply was **rolled back** | [Firewall Apply Rolled Back](Firewall-Apply-Rolled-Back) |
+| Something stopped working after an apply, or you're locked out | [Recovering From a Firewall Problem](Recovering-From-a-Firewall-Problem) |
+| **refused** under *Firewall environment* | [Before Enabling Enforcement](Before-Enabling-Enforcement) |
+| **drift** | [Firewall Drift](Firewall-Drift) |
+| **blocked: management path** | [Management Path Protection](Management-Path-Protection) |
+
+## Monitoring, alerts and Desired State
+
+| You see | Go to |
+|---|---|
+| **Unknown** anywhere | [Host Shows Unknown](Host-Shows-Unknown) · [What "Unknown" Means](What-Unknown-Means) |
+| Monitoring data is old; **No monitoring data**; **Unreachable / stale** | [Monitoring Is Stale](Monitoring-Is-Stale) |
+| **Delivery failing**, **Delivery retrying**, *may have arrived twice* | [Notification Failed](Notification-Failed) |
+| **Restore failed** (Desired State), *Automatic restore paused — needs attention* | [Restore Needs Attention](Restore-Needs-Attention#desired-state) |
+
+## DROOL itself
+
+| You see | Go to |
+|---|---|
+| After restoring a backup: hosts **Ahead of DROOL**, **Blocked for safety**, … | [Restore Needs Attention](Restore-Needs-Attention) |
+| DROOL won't start: missing or wrong master key, an interrupted restore | [Restore Needs Attention](Restore-Needs-Attention#drool-wont-start) |
+| The setup code expired or got lost | [First Login](First-Login) |
+| The browser warns about DROOL's certificate | [First Login](First-Login) · [Configuration](Configuration#your-own-tls-certificate) |
+| Lost your authenticator app | [Two-Factor Authentication](Two-Factor-Authentication#if-you-lose-your-authenticator) |
+| A **security issue** in the header | [Secure Your Installation](Secure-Your-Installation) |
+| The audit history failed verification | [Audit Log](Audit-Log#if-verification-fails) |
+
+## Still stuck?
+
+- The run's output, the host's **Test connection**, and the [audit log](Audit-Log) usually say what
+  happened.
+- DROOL's own log: `journalctl -u drool` (native), `docker compose logs drool` (Docker), or
+  `journalctl --user -u drool` (Podman).

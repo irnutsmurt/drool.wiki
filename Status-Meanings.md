@@ -1,0 +1,60 @@
+# Status meanings
+
+Every status word DROOL shows, in one place. Each links to the page that explains it in full.
+
+## Host statuses
+
+| Status | Meaning | What to do |
+|---|---|---|
+| **Ready** | DROOL can reach and manage the host | Nothing |
+| **Untested** | Not tested yet, or its sign-in changed | **Test connection** ([Testing a Connection](Testing-a-Connection)) |
+| **Needs host key** | DROOL won't connect until you approve the host's SSH key | [SSH Host Key Verification](SSH-Host-Key-Verification) |
+| **Host key changed** | The host presented a different key than the one approved | [SSH Host Key Changed](SSH-Host-Key-Changed) |
+| **Access denied** | The host refused DROOL's login | [Authentication Failed](Authentication-Failed) |
+| **Unreachable** | DROOL can't connect to the host's SSH port | [Host Won't Connect](Host-Wont-Connect) |
+| **Unsupported** | Not Linux, or no systemd (service management and reboots don't work; commands, scripts and packages do) | [Glossary: supported distributions](Glossary#supported-distributions) |
+
+## Run results
+
+**succeeded**, **failed**, **timed out**, **interrupted**, **outcome unknown**, **skipped**, **cancelled**,
+**unsupported**, **incompatible**, and while running **queued**, **waiting for host**, **connecting**,
+**running**, **rebooting**, **waiting for host to return**, **verifying**: [Failed, Interrupted and Unknown Outcomes](Failed-Interrupted-and-Unknown-Outcomes) ·
+[Understanding Run Results](Understanding-Run-Results). A whole run can also be **paused**
+([Canary Hosts](Canary-Hosts#when-a-run-is-paused)).
+
+## Shepherds
+
+| Status | Page |
+|---|---|
+| **connected**, **offline**, **identity conflict** | [Shepherd Offline](Shepherd-Offline) · [Shepherd PKI](Shepherd-PKI) |
+| **compatible**, **update available**, **reduced capabilities**, **update required**, **incompatible** | [Shepherd Incompatible](Shepherd-Incompatible) |
+
+## Monitoring and alerts
+
+| Status | Page |
+|---|---|
+| Health **OK**, **Info**, **Warning**, **Critical**, **No data yet** | [Fleet Monitoring](Fleet-Monitoring) · [Host Monitoring](Host-Monitoring) |
+| **Unknown** | [What "Unknown" Means](What-Unknown-Means) |
+| Alerts **Active**, **Acknowledged**, **Resolved**, **Cleared** (not a recovery), **Suppressed by maintenance** | [Understanding Alerts](Understanding-Alerts) · [Recovered vs Cleared by Configuration](Recovered-vs-Cleared-by-Configuration) |
+| Notification **Notified**, **Sending**, **Delivery retrying**, **Partly delivered**, **Delivery failed**, **Suppressed**, **No destination** | [Understanding Alerts](Understanding-Alerts#the-alerts-page) |
+| Destination **Delivering**, **Delivery failing**, **Not used yet**, **Disabled** | [Notification Failed](Notification-Failed) |
+
+## Desired State
+
+**Compliant**, **Drift detected**, **Conflict**, **Unknown**, **Restoring…**, **Restore failed**:
+[What Desired State Is](What-Desired-State-Is#the-words-drool-uses).
+
+## Firewall
+
+| Status | Page |
+|---|---|
+| Modes **Off**, **Monitor**, **Guided**, **Enforce** | [Firewall Modes](Firewall-Modes) |
+| Environment **supported**, **refused**, **not checked** | [Before Enabling Enforcement](Before-Enabling-Enforcement) |
+| Hosts **not enforced**, **in sync**, **changes not applied**, **addresses propagating**, **transaction pending**, **drift**, **blocked: management path** | [Applying the Firewall Policy](Applying-the-Firewall-Policy#what-you-see-afterwards) |
+| Transactions **preparing**, **pending**, **committed**, **rolled back**, **failed**, **unknown** | [Automatic Rollback Protection](Automatic-Rollback-Protection#transaction-states) |
+| Connections **Covered by policy**, **DROOL management**, **Unclassified**, **Denied**, **would be denied**, **not applied yet** | [Policy Classification](Policy-Classification) |
+
+## After a restore
+
+**Reconciled**, **Recovered**, **Waiting**, **Ahead of DROOL**, **Needs attention**, **Incompatible**,
+**Blocked for safety**: [What Happens After Restore](What-Happens-After-Restore#what-waits-for-you).
