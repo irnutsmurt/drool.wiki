@@ -27,6 +27,7 @@
 <summary><b>Managing hosts</b></summary>
 
 - [Adding a Host](Adding-a-Host)
+- [DROOL's Own SSH Account](Dedicated-SSH-Account)
 - [SSH Credentials](SSH-Credentials)
 - [SSH Host Key Verification](SSH-Host-Key-Verification)
 - [Testing a Connection](Testing-a-Connection)
