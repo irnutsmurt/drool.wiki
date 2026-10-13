@@ -11,6 +11,7 @@
 - [What DROOL Does](What-DROOL-Does)
 - [Installing DROOL](Installing-DROOL)
   - [Docker Compose](Install-With-Docker-Compose)
+  - [Synology NAS](Install-On-a-Synology-NAS)
   - [Podman](Install-With-Podman)
   - [Package (.deb, .rpm)](Install-From-a-Package)
   - [Release Archive](Install-From-the-Release-Archive)
