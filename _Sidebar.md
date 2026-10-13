@@ -7,6 +7,10 @@
 
 - [What DROOL Does](What-DROOL-Does)
 - [Installing DROOL](Installing-DROOL)
+  - [Docker Compose](Install-With-Docker-Compose)
+  - [Podman](Install-With-Podman)
+  - [Package (.deb, .rpm)](Install-From-a-Package)
+  - [Release Archive](Install-From-the-Release-Archive)
 - [First Login](First-Login)
 - [Your First Host](Your-First-Host)
 - [SSH vs Shepherds](SSH-vs-Shepherds)
@@ -203,6 +207,7 @@
 <summary><b>Troubleshooting</b></summary>
 
 - [Troubleshooting (start here)](Troubleshooting)
+- [Setup Problems](Setup-Problems)
 - [Host Won't Connect](Host-Wont-Connect)
 - [SSH Host Key Changed](SSH-Host-Key-Changed)
 - [Authentication Failed](Authentication-Failed)

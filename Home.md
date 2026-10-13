@@ -28,7 +28,8 @@ More: [What DROOL Does](What-DROOL-Does).
 
 ## New here? Start with these
 
-1. [Installing DROOL](Installing-DROOL)
+1. [Installing DROOL](Installing-DROOL): today the quickest way is
+   [Docker Compose](Install-With-Docker-Compose), step by step from nothing installed
 2. [First Login](First-Login)
 3. [Your First Host](Your-First-Host)
 4. [Secure Your Installation](Secure-Your-Installation)
@@ -42,6 +43,7 @@ All examples follow one small, made-up network (`drool.example.net`, `web-01`, `
 Go to [Troubleshooting](Troubleshooting): find what you're seeing, and follow the link. The most
 common ones:
 
+- Installing, the setup code, or the first visit: [Setup Problems](Setup-Problems)
 - A host is unreachable: [Host Won't Connect](Host-Wont-Connect)
 - *Host key changed*: [SSH Host Key Changed](SSH-Host-Key-Changed)
 - A run says *outcome unknown*: [Run Outcome Unknown](Run-Outcome-Unknown) (it does **not** mean
@@ -53,7 +55,7 @@ common ones:
 
 | Section | Pages |
 |---|---|
-| **Getting started** | [What DROOL Does](What-DROOL-Does) · [Installing DROOL](Installing-DROOL) · [First Login](First-Login) · [Your First Host](Your-First-Host) · [SSH vs Shepherds](SSH-vs-Shepherds) · [Secure Your Installation](Secure-Your-Installation) · [Updating DROOL](Updating-DROOL) · [About the Examples](About-the-Examples) |
+| **Getting started** | [What DROOL Does](What-DROOL-Does) · [Installing DROOL](Installing-DROOL) ([Docker Compose](Install-With-Docker-Compose) · [Podman](Install-With-Podman) · [Package](Install-From-a-Package) · [Release Archive](Install-From-the-Release-Archive)) · [First Login](First-Login) · [Your First Host](Your-First-Host) · [SSH vs Shepherds](SSH-vs-Shepherds) · [Secure Your Installation](Secure-Your-Installation) · [Updating DROOL](Updating-DROOL) · [About the Examples](About-the-Examples) |
 | **Managing hosts** | [Adding a Host](Adding-a-Host) · [SSH Credentials](SSH-Credentials) · [SSH Host Key Verification](SSH-Host-Key-Verification) · [Testing a Connection](Testing-a-Connection) · [Host Details](Host-Details) · [Packs](Packs) · [Tags](Tags) · [Jump Hosts](Jump-Hosts) · [Installing a Shepherd](Installing-a-Shepherd) · [Shepherd Capability Presets](Shepherd-Capability-Presets) · [SSH Fallback](SSH-Fallback) · [Updating Shepherds](Updating-Shepherds) · [Removing a Host](Removing-a-Host) |
 | **Monitoring** | [Fleet Monitoring](Fleet-Monitoring) · [Host Monitoring](Host-Monitoring) · [CPU, Memory and Load](CPU-Memory-and-Load) · [Filesystems and Disk Space](Filesystems-and-Disk-Space) · [Storage Health](Storage-Health) · [Temperatures](Temperatures) · [GPUs](GPUs) · [Service Monitoring](Service-Monitoring) · [Monitoring Settings](Monitoring-Settings) · [Health Overrides](Health-Overrides) · [SSH vs Shepherd Monitoring](Monitoring-Through-SSH-vs-Shepherd) · [What "Unknown" Means](What-Unknown-Means) |
 | **Alerts** | [Understanding Alerts](Understanding-Alerts) · [Acknowledging an Alert](Acknowledging-an-Alert) · [Maintenance Mode](Maintenance-Mode) · [Email](Email-Notifications) · [Discord](Discord-Notifications) · [Slack](Slack-Notifications) · [Webhooks](Webhooks) · [Notification Routing](Notification-Routing) · [Recovered vs Cleared by Configuration](Recovered-vs-Cleared-by-Configuration) |
@@ -65,7 +67,7 @@ common ones:
 | **Network Activity** | [What DROOL Can See](What-DROOL-Can-See) · [Shepherd vs SSH Visibility](Agent-vs-SSH-Visibility) · [Connection Details](Connection-Details) · [Internal vs External](Internal-vs-External) · [GeoIP and ASN](GeoIP-and-ASN) · [Policy Classification](Policy-Classification) · [Creating a Policy From Observed Traffic](Creating-a-Policy-From-Observed-Traffic) |
 | **Security** | [Two-Factor Authentication](Two-Factor-Authentication) · [Re-authentication](Re-authentication) · [Users and Roles](Users-and-Roles) · [API Tokens](API-Tokens) · [Short-Lived SSH Certificates](Short-Lived-SSH-Certificates) · [Moving Hosts to SSH Certificates](Moving-Hosts-to-SSH-Certificates) · [SSH CA Rotation](SSH-CA-Rotation) · [Shepherd PKI](Shepherd-PKI) · [Taking the Agent Root CA Offline](Taking-the-Agent-Root-CA-Offline) · [Audit Log](Audit-Log) · [Remote Audit Copy](Remote-Audit-Copy) · [The Master Key](Master-Key) · [Key Rotation](Key-Rotation) |
 | **Backup and recovery** | [Backup and Recovery](Backup-and-Recovery) · [What a Backup Contains](What-a-Backup-Contains) · [What a Backup Does Not Contain](What-a-Backup-Does-Not-Contain) · [Docker](Docker-Backup) · [Native Installation](Native-Installation-Backup) · [Podman](Podman-Backup) · [Verifying a Backup](Verifying-a-Backup) · [Restoring a Controller](Restoring-a-Controller) · [What Happens After Restore](What-Happens-After-Restore) · [Host Reconciliation](Host-Reconciliation) · [Recovering Without Credentials](Recovering-Without-Credentials) |
-| **Troubleshooting** | [Troubleshooting](Troubleshooting) (start here) · [Host Won't Connect](Host-Wont-Connect) · [SSH Host Key Changed](SSH-Host-Key-Changed) · [Authentication Failed](Authentication-Failed) · [Sudo Failed](Sudo-Failed) · [Shepherd Offline](Shepherd-Offline) · [Shepherd Incompatible](Shepherd-Incompatible) · [Package Manager Busy](Package-Manager-Busy) · [dpkg Was Interrupted](dpkg-Was-Interrupted) · [Service Won't Start](Service-Wont-Start) · [Firewall Apply Rolled Back](Firewall-Apply-Rolled-Back) · [Host Shows Unknown](Host-Shows-Unknown) · [Monitoring Is Stale](Monitoring-Is-Stale) · [Notification Failed](Notification-Failed) · [Run Outcome Unknown](Run-Outcome-Unknown) · [Restore Needs Attention](Restore-Needs-Attention) |
+| **Troubleshooting** | [Troubleshooting](Troubleshooting) (start here) · [Setup Problems](Setup-Problems) · [Host Won't Connect](Host-Wont-Connect) · [SSH Host Key Changed](SSH-Host-Key-Changed) · [Authentication Failed](Authentication-Failed) · [Sudo Failed](Sudo-Failed) · [Shepherd Offline](Shepherd-Offline) · [Shepherd Incompatible](Shepherd-Incompatible) · [Package Manager Busy](Package-Manager-Busy) · [dpkg Was Interrupted](dpkg-Was-Interrupted) · [Service Won't Start](Service-Wont-Start) · [Firewall Apply Rolled Back](Firewall-Apply-Rolled-Back) · [Host Shows Unknown](Host-Shows-Unknown) · [Monitoring Is Stale](Monitoring-Is-Stale) · [Notification Failed](Notification-Failed) · [Run Outcome Unknown](Run-Outcome-Unknown) · [Restore Needs Attention](Restore-Needs-Attention) |
 | **Reference** | [Glossary](Glossary) · [Status Meanings](Status-Meanings) · [Ports and Files](Ports-and-Files) · [Configuration](Configuration) · [Command Line](Command-Line) |
 
 This guide describes DROOL as it is today, including its limits. For developers and the full technical
