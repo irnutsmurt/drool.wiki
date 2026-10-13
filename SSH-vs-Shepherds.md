@@ -82,6 +82,10 @@ such as package updates, aren't limited by that budget.
 
 ## Next
 
-- [Installing a Shepherd](Installing-a-Shepherd)
-- [Shepherd Capability Presets](Shepherd-Capability-Presets)
-- [Monitoring Through SSH vs Shepherd](Monitoring-Through-SSH-vs-Shepherd)
+**[Installing a Shepherd](Installing-a-Shepherd)**, on a host where one of the reasons above
+applies. Otherwise there's nothing to do: SSH hosts need nothing more.
+
+## Related
+
+[Shepherd Capability Presets](Shepherd-Capability-Presets) ·
+[Monitoring Through SSH vs Shepherd](Monitoring-Through-SSH-vs-Shepherd)

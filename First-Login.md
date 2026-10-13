@@ -109,6 +109,8 @@ If every administrator is locked out, a new one can be created on the controller
   and that the *Agent Root CA private key is on this controller*. Neither is urgent; both are
   explained in [Secure Your Installation](Secure-Your-Installation).
 - **Light, Dark, System** at the top switches the colour theme (saved in this browser).
+- **On a phone**, the sidebar is behind the **☰** button, tables show one card per row, and the
+  firewall policy opens in its [Rules view](Rules-View) (the topology map is for larger screens).
 - **Your name** and **Sign out** are at the top right; your own settings are under
   **Settings → Account**.
 
@@ -142,5 +144,6 @@ Lost your authenticator app instead? See [Two-Factor Authentication](Two-Factor-
 
 ## Next
 
-1. [Secure Your Installation](Secure-Your-Installation) — at least turn on two-factor sign-in.
-2. [Your First Host](Your-First-Host) — connect your first machine.
+**[Your First Host](Your-First-Host)**: connect your first machine, run a command on it and see it
+in Monitoring. After that, [Secure Your Installation](Secure-Your-Installation) (at least turn on
+two-factor sign-in).

@@ -1,5 +1,8 @@
 **[DROOL User Guide](Home)**
 
+<!-- docs-version: see the note at the top of Home.md. -->
+*For the development version (`main`); no stable release yet.*
+
 **[Troubleshooting](Troubleshooting)** · **[Glossary](Glossary)**
 
 <details open>
@@ -230,9 +233,12 @@
 <summary><b>Reference</b></summary>
 
 - [Glossary](Glossary)
+- [Supported Platforms](Supported-Platforms)
 - [Status Meanings](Status-Meanings)
 - [Ports and Files](Ports-and-Files)
 - [Configuration](Configuration)
 - [Command Line](Command-Line)
+- [Webhook Reference](Webhook-Reference)
+- [Remote Audit Copy Reference](Remote-Audit-Copy-Reference)
 
 </details>

@@ -88,6 +88,10 @@ someone chooses the newer one. See [Workflow Revisions](Workflow-Revisions).
 **Archive** retires a workflow: schedules using it keep running their revision; new schedules can't
 choose it. **Show archived** on the Workflows page lists archived workflows.
 
+## Next
+
+**[Schedules](Schedules)**: run the workflow at set times, for example every Sunday at 03:00.
+
 ## Related
 
 [Schedules](Schedules) · [Workflow Revisions](Workflow-Revisions) · [Canary Hosts](Canary-Hosts) ·

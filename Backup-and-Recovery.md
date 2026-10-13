@@ -30,15 +30,13 @@ Two facts matter more than anything else on this topic:
 
 1. **Once, now:** copy `master.key` to a password manager or an encrypted USB stick
    ([how](Master-Key#keeping-a-copy)).
-2. **Every night:** make a backup and copy it off the controller. For example, on a native
-   installation, a root crontab line (`sudo crontab -e`):
-
-   ```text
-   15 3 * * * sudo -u drool drool backup && rsync -a /var/lib/drool/backups/ backup-host.example.net:drool-backups/
-   ```
-
-   `backup-host.example.net` stands for your backup machine. Backups are safe to make while DROOL
-   runs. Delete old ones from `/var/lib/drool/backups/` from time to time; DROOL doesn't.
+2. **Every night:** make a backup and copy it off the controller. On a native installation that's one
+   line in root's crontab, but only once root can copy to your backup machine over SSH without a
+   password and you've tested that copy by hand:
+   [Native Installation Backup](Native-Installation-Backup#copy-it-off-the-controller) shows all
+   three steps. With Docker or Podman: [Docker Backup](Docker-Backup#every-night-automatically),
+   [Podman Backup](Podman-Backup#every-night-automatically). Backups are safe to make while DROOL
+   runs. Delete old ones from time to time; DROOL doesn't.
 3. **Now and then:** check a backup with `drool backup verify` ([Verifying a Backup](Verifying-a-Backup)).
 4. **Before every update:** make a backup ([Updating DROOL](Updating-DROOL)).
 
@@ -48,6 +46,23 @@ folder was made.
 
 ![Settings → System → Backup and restore: what a backup contains, the commands for Docker, Podman and a native installation, the reminder about the master key, and drool backup verify](images/system-backup-commands.png)
 
+## When something goes wrong
+
+| Situation | What to do |
+|---|---|
+| The controller machine is gone | Install DROOL on another machine and, before setting it up, restore your latest backup with the master key you kept ([Restoring a Controller](Restoring-a-Controller)). Start it, point the name or address Shepherds use at it if it changed, then work through **Settings → System → Restore** ([What Happens After Restore](What-Happens-After-Restore)) |
+| The master key is lost | DROOL refuses to start with a missing or wrong key. Restore the latest backup without its credentials; everything else comes back ([Recovering Without Credentials](Recovering-Without-Credentials)) |
+| A restore was interrupted | DROOL refuses to start and says so. `drool restore --recover` puts the previous installation back ([commands](Restoring-a-Controller#if-something-goes-wrong)) |
+| After a restore, hosts are *Ahead of DROOL*, *Needs attention*, *Update required* or *Blocked* | **Settings → System → Restore** explains each one ([What Happens After Restore](What-Happens-After-Restore)) |
+| After a restore, Shepherds can't connect, because the Shepherd CA was replaced after the backup was made | Issue a new intermediate CA with the offline root key (**Shepherds → Trust (PKI)**, or `drool agent-ca rotate --root-key FILE`): its trust manifest supersedes the one the Shepherds hold ([Shepherd PKI](Shepherd-PKI)) |
+| An update went wrong | [Going back](Updating-DROOL#if-something-went-wrong-going-back) |
+| The audit history failed verification | [If verification fails](Audit-Log#if-verification-fails) |
+| A Shepherd was compromised | Revoke it (on its host's page, or under **Shepherds**), and enroll it again after reinstalling the host. If you later restore an older backup, revoke it again: Shepherds older than M16 don't report a revocation made after the backup |
+| The master key may have leaked | Rotate it ([Key Rotation](Key-Rotation)), and keep the saved previous key with the older backups, offline |
+
+These situations need a person on purpose: DROOL won't guess which side of a disagreement is right,
+roll a host back to an old backup, or repeat an operation whose outcome it can't know.
+
 ## Other things worth keeping
 
 - **The Agent Root CA key**, once you've exported it from the controller (a different secret, for a
@@ -55,3 +70,7 @@ folder was made.
 - **Your release-signing key** for Shepherd updates, if you use one ([Updating Shepherds](Updating-Shepherds)).
 
 Both should be kept offline, and separately from the backups.
+
+## Next
+
+**Make your first backup now**, the way your DROOL is installed: [Docker Backup](Docker-Backup) · [Native Installation Backup](Native-Installation-Backup) · [Podman Backup](Podman-Backup).
