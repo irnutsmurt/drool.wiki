@@ -31,7 +31,7 @@ shows the error and **Attempts** for each try. Then:
 | *rate limited by the receiver (HTTP 429)* | Too many messages at once | Nothing: DROOL waits as long as asked |
 
 Per destination: [Email](Email-Notifications#if-the-test-fails) · [Discord](Discord-Notifications#if-the-test-fails) ·
-[Slack](Slack-Notifications#if-the-test-fails) · [Webhook Reference](Webhook-Reference#how-drool-treats-the-receivers-answer).
+[Slack](Slack-Notifications#if-the-test-fails) · [Telegram](Telegram-Notifications#if-the-test-fails) · [Webhook Reference](Webhook-Reference#how-drool-treats-the-receivers-answer).
 
 ## After fixing it
 

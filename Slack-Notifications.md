@@ -70,4 +70,4 @@ More: [Notification Failed](Notification-Failed).
 ## Related
 
 [Notification Routing](Notification-Routing) · [Understanding Alerts](Understanding-Alerts) ·
-[Email](Email-Notifications) · [Discord](Discord-Notifications) · [Webhooks](Webhooks)
+[Email](Email-Notifications) · [Discord](Discord-Notifications) · [Telegram](Telegram-Notifications) · [Webhooks](Webhooks)

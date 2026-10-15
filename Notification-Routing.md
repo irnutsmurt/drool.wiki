@@ -15,7 +15,7 @@ setting, "send gpu-01's critical alerts only to Discord" is a route.
 - Everyone with **notifications.read** (administrators, operators, auditors) can see routes and the
   delivery history. Changing them needs **notifications.manage** (administrators).
 - Add your destinations first ([Email](Email-Notifications), [Discord](Discord-Notifications),
-  [Slack](Slack-Notifications), [Webhooks](Webhooks)).
+  [Slack](Slack-Notifications), [Telegram](Telegram-Notifications), [Webhooks](Webhooks)).
 
 ## Where to find it
 

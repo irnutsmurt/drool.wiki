@@ -29,7 +29,7 @@ explains the difference in detail.
 |---|---|---|
 | **Hosts** | Add machines, check DROOL can reach them, see what they are (OS, disks, network, services) | [Your First Host](Your-First-Host) |
 | **Monitoring** | CPU, memory, disks, temperatures, GPUs, services and disk health, with history | [Fleet Monitoring](Fleet-Monitoring) |
-| **Alerts** | Be told when something is wrong (email, Discord, Slack, webhook), and keep quiet during maintenance | [Understanding Alerts](Understanding-Alerts) |
+| **Alerts** | Be told when something is wrong (email, Discord, Slack, Telegram, webhook), and keep quiet during maintenance | [Understanding Alerts](Understanding-Alerts) |
 | **Runs** | Run a command or script on many machines, install and remove packages, install updates, restart services, reboot | [Running a Command](Running-a-Command) |
 | **Files** | Browse, edit, upload and download files; send one file to many machines with a preview and a rollback | [Browsing Files](Browsing-Files) |
 | **Automation** | Schedules ("every Sunday at 3:00") and workflows ("update, reboot if needed, check the service is running") | [Schedules](Schedules) |

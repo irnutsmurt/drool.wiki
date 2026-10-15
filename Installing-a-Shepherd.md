@@ -185,4 +185,4 @@ image is still an old one.
 
 [Shepherd Capability Presets](Shepherd-Capability-Presets) · [SSH Fallback](SSH-Fallback) ·
 [Updating Shepherds](Updating-Shepherds) · [Shepherd PKI](Shepherd-PKI) ·
-[Removing a Host](Removing-a-Host#removing-a-shepherd-from-a-machine)
+[Uninstalling a Shepherd](Removing-a-Host#uninstalling-a-shepherd)

@@ -12,6 +12,7 @@
 - [Installing DROOL](Installing-DROOL)
   - [Docker Compose](Install-With-Docker-Compose)
   - [Synology NAS](Install-On-a-Synology-NAS)
+  - [Compose Data Volume](Compose-Data-Volume)
   - [Podman](Install-With-Podman)
   - [Package (.deb, .rpm)](Install-From-a-Package)
   - [Release Archive](Install-From-the-Release-Archive)
@@ -71,6 +72,7 @@
 - [Email Notifications](Email-Notifications)
 - [Discord Notifications](Discord-Notifications)
 - [Slack Notifications](Slack-Notifications)
+- [Telegram Notifications](Telegram-Notifications)
 - [Webhooks](Webhooks)
 - [Notification Routing](Notification-Routing)
 - [Recovered vs Cleared](Recovered-vs-Cleared-by-Configuration)
@@ -167,6 +169,7 @@
 - [Connection Details](Connection-Details)
 - [Internal vs External](Internal-vs-External)
 - [GeoIP and ASN](GeoIP-and-ASN)
+- [Classifying Traffic](Classifying-Traffic)
 - [Policy Classification](Policy-Classification)
 - [Policy From Observed Traffic](Creating-a-Policy-From-Observed-Traffic)
 

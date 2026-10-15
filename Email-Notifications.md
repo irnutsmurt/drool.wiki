@@ -105,4 +105,4 @@ More: [Notification Failed](Notification-Failed).
 ## Related
 
 [Notification Routing](Notification-Routing) · [Understanding Alerts](Understanding-Alerts) ·
-[Discord](Discord-Notifications) · [Slack](Slack-Notifications) · [Webhooks](Webhooks)
+[Discord](Discord-Notifications) · [Slack](Slack-Notifications) · [Telegram](Telegram-Notifications) · [Webhooks](Webhooks)
