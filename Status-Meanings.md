@@ -74,7 +74,7 @@ See [Fleet Monitoring](Fleet-Monitoring) and [Host Monitoring](Host-Monitoring).
 | Environment **supported**, **refused**, **not checked** | [Before Enabling Enforcement](Before-Enabling-Enforcement) |
 | Hosts **not enforced**, **in sync**, **changes not applied**, **addresses propagating**, **transaction pending**, **drift**, **blocked: management path** | [Applying the Firewall Policy](Applying-the-Firewall-Policy#what-you-see-afterwards) |
 | Transactions **preparing**, **pending**, **committed**, **rolled back**, **failed**, **unknown** | [Automatic Rollback Protection](Automatic-Rollback-Protection#transaction-states) |
-| Connections **Covered by policy**, **Management path**, **Not in policy**, **Denied**, **would be denied**, **not applied yet** | [Policy Classification](Policy-Classification) |
+| Connections **Covered by policy**, **Management path**, **Not in policy**, **Denied**, **Would be denied**, **not enforced**, **not applied yet** | [Policy Classification](Policy-Classification) |
 | Connections **DROOL management**, **Expected**, **Classified**, **Known service**, **Unknown** | [Classifying Traffic](Classifying-Traffic) |
 
 ## After a restore
